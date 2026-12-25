@@ -6,6 +6,8 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>disable</Nullable>
     <Platforms>x64</Platforms>
+    <Version>$(VersionPrefix)</Version>
+    <AssemblyVersion>0.10</AssemblyVersion>
   </PropertyGroup>
 
 </Project>
